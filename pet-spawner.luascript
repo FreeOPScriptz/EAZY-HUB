@@ -625,7 +625,7 @@ PetsTab:CreateLabel("UI & Script by @opscripter")
 
 -- 🎉 Load Complete
 Rayfield:Notify({
-    Title = "🚀 SKID HUB LOADED!",
+    Title = "🚀 EAZY HUB LOADED!",
     Content = "✅ FULL SYSTEM: Spawn/EQUIP/Ride/Fly/ Functional pets!",
     Duration = 7
 })
